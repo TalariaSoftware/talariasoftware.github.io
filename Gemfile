@@ -1,6 +1,7 @@
 source 'https://rubygems.org'
 
 gem 'jekyll'
+gem 'bigdecimal' # required for liquid 4.0.4
 
 gem 'webrick'
 
